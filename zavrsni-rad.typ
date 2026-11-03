@@ -69,6 +69,10 @@
 // TODO: Овде укључујете поглавља
 #include "poglavlja/1-uvod.typ"
 #include "poglavlja/2-stanje.typ"
+#include "poglavlja/3-tehnologije.typ"
+#include "poglavlja/4-specifikacija.typ"
+#include "poglavlja/5-implementacija.typ"
+#include "poglavlja/6-prikaz-resenja.typ"
 #include "poglavlja/7-zakljucak.typ"
 
 
@@ -82,7 +86,7 @@
         #outline(title: none, target: figure.where(kind: image))
     ]
 
-    if query(figure.where(kind: image)).len() > 0  [
+    if query(figure.where(kind: raw)).len() > 0  [
         = Списак листинга
         <spisak-listinga>
         #outline(title: none, target: figure.where(kind: raw))
@@ -111,6 +115,8 @@
 // TODO: Додаци - искоментарисати ако се не користе
 #include "poglavlja/dodatak 1 - skracenice.typ"
 #include "poglavlja/dodatak 2 - pojmovi.typ"
+#include "poglavlja/dodatak 3 - gramatika.typ"
+#include "poglavlja/dodatak 4 - ponavljanje rezultata.typ"
 
 #include "biografija.typ"
 

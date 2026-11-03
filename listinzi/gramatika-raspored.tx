@@ -1,0 +1,12 @@
+Schedule:
+    'schedule' '{'
+        start=StartClause?
+        frequency=Frequency?
+        end=EndClause?
+    '}'
+;
+
+Frequency:
+      'once'
+    | 'every' interval=Interval
+;

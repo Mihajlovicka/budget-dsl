@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Припрема језика и модела" id="page">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1200" pageHeight="900">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="phase1" value="1. Припрема језика" style="text;fontSize=18;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="grammar" value="Граматика&lt;br&gt;grammar.tx" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="55" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metamodel" value="Парсер и метамодел&lt;br&gt;Правила и Python класе" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="300" y="55" width="215" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="x1" value="textX" edge="1" parent="1" source="grammar" target="metamodel" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2" value="2. Учитавање програма" style="text;fontSize=18;fontStyle=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="40" y="163" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="program" value="Програм&lt;br&gt;porodicni-budzet.budget" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="215" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="model" value="Модел&lt;br&gt;Конкретни Python објекти" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="580" y="215" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="x2" value="" edge="1" parent="1" source="program" target="load" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="load" value="Учитавање програма" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="300" y="215" width="215" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="use-parser" value="" edge="1" parent="1" source="metamodel" target="load" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="create-model" value="" edge="1" parent="1" source="load" target="model" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

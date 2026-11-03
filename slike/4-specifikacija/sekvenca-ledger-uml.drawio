@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="ledger-sekvenca" name="Поређење са Ledger-ом">
+    <mxGraphModel dx="1700" dy="1150" grid="1" gridSize="10" guides="1" connect="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lifeline-0" value="Корисник" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-1" value="Ledger CLI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="225" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-2" value="Budget CLI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="430" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-3" value="Парсер" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="635" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-4" value="CSV увоз" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="840" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-5" value="Поређење" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-6" value="Симулатор" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-7" value="HTML извештај" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=50;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=21;" vertex="1" parent="1">
+          <mxGeometry x="1455" y="20.0" width="170" height="1480.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-0" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-0">
+          <mxGeometry x="78" y="70.0" width="14" height="1360.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-1">
+          <mxGeometry x="78" y="120.0" width="14" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-2">
+          <mxGeometry x="78" y="230.0" width="14" height="1160.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-3">
+          <mxGeometry x="78" y="280.0" width="14" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-4" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-4">
+          <mxGeometry x="78" y="500.0" width="14" height="60.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-5" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-5">
+          <mxGeometry x="78" y="720.0" width="14" height="235.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-6" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-6">
+          <mxGeometry x="78" y="770.0" width="14" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-7" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-7">
+          <mxGeometry x="78" y="1230.0" width="14" height="65.0" as="geometry" />
+        </mxCell>
+        <mxCell id="message-0" value="Извоз дневника" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.040434;entryX=0;entryY=0.076900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-0" target="activation-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-1" value="stvarno.csv" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.846200;entryX=1;entryY=0.077228;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-1" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-2" value="compare … --actual stvarno.csv" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.121301;entryX=0;entryY=0.004284;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-0" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-3" value="Учитавање плана" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.047431;entryX=0;entryY=0.083300;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-2" target="activation-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-4" value="Исход учитавања" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.833300;entryX=1;entryY=0.086233;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-3" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-5" value="Учитај ставке из stvarno.csv" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.237086;entryX=0;entryY=0.083300;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-2" target="activation-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-6" value="Исход увоза" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.833300;entryX=1;entryY=0.275888;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-4" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-7" value="Поређење плана и ставки" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.426741;entryX=0;entryY=0.021300;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-2" target="activation-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-8" value="Симулирај план" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.234000;entryX=0;entryY=0.076900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-5" target="activation-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-9" value="Исход симулације" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.846200;entryX=1;entryY=0.446800;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-6" target="activation-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-10" value="Исход поређења" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.957400;entryX=1;entryY=0.616405;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-5" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-11" value="Генерисање HTML-а" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=1;exitY=0.866397;entryX=0;entryY=0.076900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-2" target="activation-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-12" value="HTML садржај" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.846200;entryX=1;entryY=0.909483;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-7" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-13" value="Путања сачуваног извештаја" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.982741;entryX=1;entryY=0.955860;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comparison-note" value="Груписање ставки по месецу&lt;br&gt;и израчунавање разлика" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=21;fontColor=#302d40;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="880.0" width="310" height="50.0" as="geometry" />
+        </mxCell>
+        <mxCell id="save-note" value="Чување HTML датотеке" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=21;fontColor=#302d40;" vertex="1" parent="1">
+          <mxGeometry x="535" y="1330.0" width="250" height="30.0" as="geometry" />
+        </mxCell>
+        <mxCell id="frame0" value="break" style="shape=umlFrame;fillColor=none;strokeColor=#355a93;fontSize=20;width=80;height=30;" vertex="1" parent="1">
+          <mxGeometry x="35" y="368" width="775" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="guard0" value="[план не може да се учита]" style="text;html=1;align=left;verticalAlign=middle;fontSize=21;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="127" y="372" width="670" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="notice0" value="Грешка при учитавању плана" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.173276;entryX=1;entryY=0.265441;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frame1" value="break" style="shape=umlFrame;fillColor=none;strokeColor=#355a93;fontSize=20;width=80;height=30;" vertex="1" parent="1">
+          <mxGeometry x="35" y="588" width="775" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="guard1" value="[CSV ред није исправан]" style="text;html=1;align=left;verticalAlign=middle;fontSize=21;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="127" y="592" width="670" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="notice1" value="Грешка и број реда" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.362931;entryX=1;entryY=0.427206;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frame2" value="break" style="shape=umlFrame;fillColor=none;strokeColor=#355a93;fontSize=20;width=80;height=30;" vertex="1" parent="1">
+          <mxGeometry x="35" y="979" width="775" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="guard2" value="[модел није исправан или недостаје курс]" style="text;html=1;align=left;verticalAlign=middle;fontSize=21;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="127" y="983" width="670" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="notice2" value="Поређење је прекинуто" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.700000;entryX=1;entryY=0.714706;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="frame3" value="opt" style="shape=umlFrame;fillColor=none;strokeColor=#355a93;fontSize=20;width=80;height=30;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1095" width="775" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="guard3" value="[нема ставки у периоду или назив није у плану]" style="text;html=1;align=left;verticalAlign=middle;fontSize=21;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="127" y="1099" width="670" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="notice3" value="Упозорење у терминалу" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=21;labelBackgroundColor=#ffffff;exitX=0;exitY=0.800000;entryX=1;entryY=0.800000;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

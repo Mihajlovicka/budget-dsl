@@ -1,0 +1,45 @@
+%YAML 1.2
+---
+name: Budget DSL
+file_extensions:
+  - budget
+scope: source.budgetdsl
+contexts:
+  main:
+    - match: '//.*$'
+      scope: comment.line.double-slash.budgetdsl
+    - match: '/\*'
+      scope: punctuation.definition.comment.begin.budgetdsl
+      push:
+        - meta_scope: comment.block.budgetdsl
+        - match: '\*/'
+          scope: punctuation.definition.comment.end.budgetdsl
+          pop: true
+    - match: '"'
+      scope: punctuation.definition.string.begin.budgetdsl
+      push:
+        - meta_scope: string.quoted.double.budgetdsl
+        - match: '\\.'
+          scope: constant.character.escape.budgetdsl
+        - match: '"'
+          scope: punctuation.definition.string.end.budgetdsl
+          pop: true
+    - match: "'"
+      scope: punctuation.definition.string.begin.budgetdsl
+      push:
+        - meta_scope: string.quoted.single.budgetdsl
+        - match: '\\.'
+          scope: constant.character.escape.budgetdsl
+        - match: "'"
+          scope: punctuation.definition.string.end.budgetdsl
+          pop: true
+    - match: '\b(EUR|RSD|USD|GBP|CHF|default|savings|high|medium|low|must pay|annual|monthly)\b'
+      scope: constant.language.budgetdsl
+    - match: '\b(budget|baseCurrency|exchangeRate|account|income|expense|categories|amount|schedule|priority|category|pay|from|to|limit|of|rule|report|once|every|month|when|spent|goal|progress|remaining|notify|recommend|debt|interestRate|payment|current|savingsRate|discretionaryLimit|allocate|is|complete|time|between|and|coverShortfallsFrom|for|until|months|years|year|weeks|week|plan)\b'
+      scope: keyword.control.budgetdsl
+    - match: '(?<![\w.])-?\b[0-9]+(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?\b'
+      scope: constant.numeric.budgetdsl
+    - match: '>=|<=|==|>|<|%'
+      scope: keyword.operator.budgetdsl
+    - match: '[{}(),]'
+      scope: punctuation.section.budgetdsl

@@ -1,0 +1,13 @@
+Expense:
+    'expense' name=STRING '{'
+        'amount' amount=MoneyAmount
+        schedule=Schedule?
+        priority=Priority?
+        'category' category=[CategoryDecl]
+        payFrom=PayFrom?
+    '}'
+;
+
+CategoryDecl:
+    name=ID
+;

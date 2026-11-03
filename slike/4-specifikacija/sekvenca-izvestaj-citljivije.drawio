@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="budget-sekvenca" name="Генерисање извештаја">
+    <mxGraphModel dx="1200" dy="950" grid="1" gridSize="10" guides="1" connect="1" page="1" pageScale="1" pageWidth="1200" pageHeight="950">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lifeline-0" value="Корисник" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-1" value="CLI" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-2" value="Парсер" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="410" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-3" value="Симулатор" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="600" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-4" value="Валидатор" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="790" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="lifeline-5" value="Извештај" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=44;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontColor=#302d40;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="980" y="20.0" width="150" height="1046.0" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" value="loop" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#355a93;fontColor=#302d40;fontSize=19;verticalAlign=top;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="646.0" width="330" height="130.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-0" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-0">
+          <mxGeometry x="68" y="80.0" width="14" height="926.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-1" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-1">
+          <mxGeometry x="68" y="85.0" width="14" height="911.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-2">
+          <mxGeometry x="68" y="140.0" width="14" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-3">
+          <mxGeometry x="68" y="348.0" width="14" height="433.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-4" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-4">
+          <mxGeometry x="68" y="403.0" width="14" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="activation-5" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;fillColor=#fffcfd;strokeColor=#355a93;" vertex="1" parent="lifeline-5">
+          <mxGeometry x="68" y="836.0" width="14" height="55.0" as="geometry" />
+        </mxCell>
+        <mxCell id="message-0" value="Команда run" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.010800;entryX=0;entryY=0.005494;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-0" target="activation-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-1" value="Учитај буџет" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.065849;entryX=0;entryY=0.090900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-1" target="activation-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-2" value="Исход учитавања" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.909100;entryX=1;entryY=0.115295;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-2" target="activation-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-3" value="Креирај симулатор" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.294212;entryX=0;entryY=0.011528;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-1" target="activation-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-4" value="Провери модел" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.138565;entryX=0;entryY=0.090900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-3" target="activation-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-5" value="Исход провере" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.909100;entryX=1;entryY=0.242469;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-4" target="activation-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-6" value="Покрени симулацију" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.582851;entryX=0;entryY=0.618967;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-1" target="activation-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-7" value="Резултат" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.988472;entryX=1;entryY=0.758501;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-3" target="activation-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-8" value="Генериши HTML" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=1;exitY=0.829844;entryX=0;entryY=0.090900;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;" edge="1" parent="1" source="activation-1" target="activation-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-9" value="HTML документ" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.909100;entryX=1;entryY=0.879290;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-5" target="activation-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="message-10" value="Путања" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.994506;entryX=1;entryY=0.983839;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-1" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="loop-note" value="[за сваки месец]&lt;br&gt;Обрачун и расподела" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=19;fontColor=#302d40;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="687" y="691.0" width="195" height="66.0" as="geometry" />
+        </mxCell>
+        <mxCell id="save-note" value="Чување датотеке" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=19;fontColor=#302d40;" vertex="1" parent="1">
+          <mxGeometry x="310" y="951.0" width="160" height="30.0" as="geometry" />
+        </mxCell>
+        <mxCell id="read-error" value="break" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#355a93;fontColor=#302d40;fontSize=19;verticalAlign=top;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="223" width="560" height="88" />
+        </mxCell>
+        <mxCell id="read-error-guard" value="[датотека није учитана]" style="text;html=1;align=left;fontSize=19;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="151" y="226" width="462" height="25" />
+        </mxCell>
+        <mxCell id="read-error-return" value="Порука о грешци" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.206367;entryX=1;entryY=0.208423;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-1" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="invalid-model" value="break" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fillColor=none;strokeColor=#355a93;fontColor=#302d40;fontSize=19;verticalAlign=top;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="65" y="488" width="560" height="88" />
+        </mxCell>
+        <mxCell id="invalid-model-guard" value="[модел није исправан]" style="text;html=1;align=left;fontSize=19;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="151" y="491" width="462" height="25" />
+        </mxCell>
+        <mxCell id="invalid-model-return" value="Порука о грешци" style="edgeStyle=none;rounded=0;html=1;strokeColor=#355a93;fontColor=#302d40;fontSize=20;labelBackgroundColor=#ffffff;exitX=0;exitY=0.497256;entryX=1;entryY=0.494600;exitPerimeter=0;entryPerimeter=0;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;" edge="1" parent="1" source="activation-1" target="activation-0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" y="-15" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="shortfall" value="Ако недостаје новца, извештај приказује непокривени износ." style="shape=note;whiteSpace=wrap;html=1;fontSize=19;align=center;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="716" y="930" width="340" height="64" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

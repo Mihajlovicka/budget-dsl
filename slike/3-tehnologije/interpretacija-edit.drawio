@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Интерпретер и генератор" id="page">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1200" pageHeight="900">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="model" value="Проверени модел&#xA;Опис података и операција" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="235" y="15" width="300" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="gen" value="Генератор кода" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="135" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="program" value="Генерисани програм" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="255" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gen-result" value="Резултат извршавања" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="375" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="interp" value="Интерпретер" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="430" y="135" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="int-result" value="Резултат извршавања" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#edf2fa;gradientColor=#f8edf1;gradientDirection=east;strokeColor=#355a93;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="430" y="255" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" value="" edge="1" parent="1" source="model" target="gen" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="" edge="1" parent="1" source="model" target="interp" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="" edge="1" parent="1" source="gen" target="program" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="покретање програма" edge="1" parent="1" source="program" target="gen-result" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="82" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4" value="" edge="1" parent="1" source="interp" target="int-result" style="html=1;rounded=0;strokeColor=#355a93;fontSize=14;endArrow=block;endFill=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

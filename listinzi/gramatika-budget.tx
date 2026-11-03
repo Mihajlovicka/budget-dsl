@@ -1,0 +1,23 @@
+Model:
+    budget=Budget
+;
+
+Budget:
+    'budget' name=STRING '{'
+        baseCurrency=BaseCurrencyDecl?
+        exchangeRates+=ExchangeRateDecl*
+        statements+=BudgetStatement*
+    '}'
+;
+
+BudgetStatement:
+      account=AccountBlock
+    | income=Income
+    | expenseCategories=ExpenseCategoriesBlock
+    | expense=Expense
+    | limit=Limit
+    | rule=Rule
+    | debt=Debt
+    | goal=Goal
+    | plan=Plan
+;

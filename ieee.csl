@@ -357,8 +357,8 @@
     <sort>
       <key variable="citation-number"/>
     </sort>
-    <layout delimiter=", ">
-      <group prefix="[" suffix="]" delimiter=", ">
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <group delimiter=", ">
         <text variable="citation-number"/>
         <text macro="citation-locator"/>
       </group>
@@ -378,6 +378,7 @@
           <group delimiter=", ">
             <text macro="title"/>
             <text variable="container-title" font-style="italic" form="short"/>
+            <text macro="publisher"/>
             <text macro="locators"/>
             <text macro="page"/>
             <text macro="issued"/>
@@ -473,6 +474,8 @@
           <group delimiter=", " suffix=".">
             <text macro="title"/>
             <text variable="container-title"/>
+            <text macro="publisher"/>
+            <date variable="issued"><date-part name="year"/></date>
           </group>
           <text macro="access"/>
         </else-if>

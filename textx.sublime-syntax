@@ -1,0 +1,45 @@
+%YAML 1.2
+---
+name: textX grammar
+file_extensions:
+  - tx
+scope: source.textx
+contexts:
+  main:
+    - match: '//.*$'
+      scope: comment.line.double-slash.textx
+    - match: '/\*'
+      push:
+        - meta_scope: comment.block.textx
+        - match: '\*/'
+          pop: true
+    - match: "'"
+      push:
+        - meta_scope: string.quoted.single.textx
+        - match: '\\.'
+          scope: constant.character.escape.textx
+        - match: "'"
+          pop: true
+    - match: '"'
+      push:
+        - meta_scope: string.quoted.double.textx
+        - match: '\\.'
+          scope: constant.character.escape.textx
+        - match: '"'
+          pop: true
+    - match: '/(?![/*])(?:\\.|[^/\\])*/'
+      scope: string.regexp.textx
+    - match: '^\s*([A-Za-z_][A-Za-z0-9_]*)(\s*:)'
+      captures:
+        1: entity.name.type.textx
+        2: punctuation.separator.textx
+    - match: '\b(STRING|ID|NUMBER|INT|BOOL|FLOAT|STRICTFLOAT|BASETYPE)\b'
+      scope: support.type.textx
+    - match: '\b[A-Za-z_][A-Za-z0-9_]*(?=\s*(?:\+=|\*=|\?=|=))'
+      scope: variable.other.member.textx
+    - match: '\b[A-Z][A-Za-z0-9_]*\b'
+      scope: entity.name.type.textx
+    - match: '\+=|\*=|\?=|=|\?|\*|\+|\|'
+      scope: keyword.operator.textx
+    - match: '\b[0-9]+\b'
+      scope: constant.numeric.textx

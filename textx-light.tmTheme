@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key><string>textX - svetla tema</string>
+  <key>settings</key>
+  <array>
+    <dict><key>settings</key>
+      <dict><key>foreground</key><string>#000000</string></dict></dict>
+    <dict><key>scope</key><string>entity.name.type</string>
+      <key>settings</key><dict><key>foreground</key><string>#267F99</string></dict></dict>
+    <dict><key>scope</key><string>support.type</string>
+      <key>settings</key><dict><key>foreground</key><string>#0000FF</string></dict></dict>
+    <dict><key>scope</key><string>variable.other.member</string>
+      <key>settings</key><dict><key>foreground</key><string>#001080</string></dict></dict>
+    <dict><key>scope</key><string>string.quoted, string.regexp</string>
+      <key>settings</key><dict><key>foreground</key><string>#A31515</string></dict></dict>
+    <dict><key>scope</key><string>keyword.operator</string>
+      <key>settings</key><dict><key>foreground</key><string>#0000FF</string></dict></dict>
+    <dict><key>scope</key><string>constant.numeric</string>
+      <key>settings</key><dict><key>foreground</key><string>#098658</string></dict></dict>
+    <dict><key>scope</key><string>comment</string>
+      <key>settings</key><dict><key>foreground</key><string>#008000</string></dict></dict>
+  </array>
+</dict>
+</plist>
